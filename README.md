@@ -24,4 +24,5 @@ Windows Server 2022 & Hyper-V Lab
 Created and configured a Windows Server 2022 virtual machine using Hyper-V. Configured networking, static IP addressing, DNS, RDP, and performed connectivity testing.
 
 <img src="images/Screenshot%202026-07-04%20154704.png" width="40%">
+![Screenshot](images/Screenshot%202026-07-04%20154704.png)
 
